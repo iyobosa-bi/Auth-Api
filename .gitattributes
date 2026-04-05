@@ -1,0 +1,26 @@
+# Set default behavior
+* text=auto eol=lf
+
+# Ignore Blade templates for language stats
+*.blade.php linguist-generated
+
+# Handle diffs for common files
+*.css diff=css
+*.scss diff=css
+*.js diff=javascript
+*.ts diff=typescript
+*.json diff=json
+*.html diff=html
+*.md diff=markdown
+*.php diff=php
+*.yml diff=yaml
+*.yaml diff=yaml
+
+# Ignore generated or optional files/folders when exporting
+/.github export-ignore
+/vendor export-ignore
+/node_modules export-ignore
+/public/storage export-ignore
+/.env export-ignore
+CHANGELOG.md export-ignore
+.styleci.yml export-ignore
